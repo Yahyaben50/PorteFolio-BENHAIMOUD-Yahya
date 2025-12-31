@@ -1,0 +1,263 @@
+/* ======================
+   RESET & BASE
+===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f5f7fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: #0b3d91;
+    font-weight: 600;
+}
+
+/* ======================
+   HEADER
+===================== */
+.header {
+    background: #0b3d91;
+    color: white;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.header h1 {
+    font-size: 28px;
+}
+
+.header nav a {
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.header nav a:hover {
+    text-decoration: underline;
+}
+
+/* ======================
+   INTRO SECTION
+===================== */
+.intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 8%;
+    flex-wrap: wrap;
+    gap: 30px;
+    background: #ffffff;
+    border-radius: 15px;
+    margin: 40px 8%;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.intro-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.intro-text h2 {
+    color: #0b3d91;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.intro-text p {
+    font-size: 17px;
+    color: #444;
+}
+
+.intro-image {
+    flex: 1;
+    text-align: center;
+    min-width: 300px;
+}
+
+.intro-image img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* ======================
+   TECHNOLOGIES
+===================== */
+.technologies {
+    text-align: center;
+    padding: 60px 8%;
+}
+
+.technologies h2 {
+    color: #0b3d91;
+    margin-bottom: 30px;
+}
+
+.tech-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.tech-card {
+    background: #0b3d91;
+    color: white;
+    padding: 20px 35px;
+    border-radius: 12px;
+    font-weight: 600;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tech-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* ======================
+   SCREENSHOTS
+===================== */
+.screenshots {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.screenshots h2 {
+    color: #0b3d91;
+    margin-bottom: 30px;
+}
+
+.screen-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.screen-grid img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+}
+
+.screen-grid img:hover {
+    transform: scale(1.05);
+}
+
+/* ======================
+   DETAILS
+===================== */
+.details {
+    background: #ffffff;
+    padding: 60px 8%;
+    margin: 40px 8%;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.details h2 {
+    color: #0b3d91;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.details ul {
+    list-style: disc inside;
+    font-size: 16px;
+    color: #444;
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* ======================
+   FOOTER
+===================== */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #0b3d91;
+    color: white;
+    margin-top: 50px;
+}
+
+/* ======================
+   RESPONSIVE
+===================== */
+@media (max-width: 768px) {
+    .intro {
+        flex-direction: column;
+    }
+
+    .intro-image img {
+        max-width: 250px;
+    }
+
+    .tech-grid {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .screen-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .details {
+        padding: 40px 5%;
+        margin: 30px 5%;
+    }
+
+    .intro-text h2 {
+        font-size: 28px;
+    }
+
+    .intro-text p {
+        font-size: 16px;
+    }
+}
+/* Lightbox */
+#lightbox {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.9);
+    justify-content: center;
+    align-items: center;
+}
+
+#lightbox img {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+#close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+}

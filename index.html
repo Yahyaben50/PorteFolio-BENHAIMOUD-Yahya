@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Portfolio | Yahya Benhaimoud</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="container">
+        <h1 class="brand">BENHAIMOUD Yahya</h1>
+        <nav>
+            <a href="#about">À propos</a>
+            <a href="#skills">Compétences</a>
+            <a href="#projects">Projets</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-text">
+        <h2 class="intro">Salut, je suis</h2>
+        <h1 class="name">Yahya Benhaimoud</h1>
+        <p class="subtitle">
+            Étudiant en Intelligence Artificielle & Sciences de Données
+        </p>
+    </div>
+    
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+    <div class="about-text">
+        <h2>À propos de moi</h2>
+        <p>
+            Je suis étudiant en Bachelor en ingénierie informatique spécialisé en Intelligence
+            Artificielle et Sciences de Données. Passionné par les technologies
+            innovantes, j’aime concevoir des solutions intelligentes combinant
+            développement web, IoT et analyse et visualisation  des données,ainsi que le traitement d'images.
+        </p>
+    </div>
+    <div class="about-image">
+        <img src="photo.jpeg" alt="Photo Yahya Benhaimoud">
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2 class="section-title">Infos & Langues</h2>
+    <div class="cards">
+        <div class="card">📧 benhaimoud20@gmail.com</div>
+        <div class="card">📞 +212 771 364 141</div>
+        <div class="card">🚗 Permis B</div>
+        <div class="card">🎂 13/10/2005</div>
+        <div class="card"><a>Mon compte </a><a href="https://github.com/Yahyaben50" target="_blank">GitHub</a></div>
+        <div class="card">🌍 Arabe (Maternelle),
+            <p>Français (DELF B2)</p> 
+             <p>Anglais (Intermédiaire)</p></div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2 class="section-title">Projets</h2>
+    <div class="projects-grid">
+
+        <div class="project-card">
+            <h3>Restaurant Web</h3>
+            <p>Site d’un restaurant développé avec HTML, CSS et JS.</p>
+            <a href="projet-restaurant.html" class="btn-details">Voir Plus</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Gestion Info Universitaire</h3>
+            <p>Application web de gestion des données académiques.</p>
+            <a href="projet-gestion.html" class="btn-details">Voir Plus</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Chatbot Intelligent</h3>
+            <p>Chatbot avancé basé sur ChatGPT.</p>
+            <a href="projet-chatbot.html" class="btn-details">Voir Plus</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Maison Connectée</h3>
+            <p>Système IoT pour contrôle de l’éclairage, température et sécurité.</p>
+            <a href="projet-iot.html" class="btn-details">Voir Plus</a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- MODALS -->
+<!-- Projet Restaurant -->
+<div id="modal-restaurant" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Restaurant Web</h2>
+        <p>Site web d’un restaurant 12Cool développé avec HTML, CSS et JS. Interface responsive, menu interactif, réservation en ligne.</p>
+        <h3>Technologies :</h3>
+        <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+        </ul>
+        <h3>Captures d'écran :</h3>
+        <img src="screens/restaurant1.png" alt="Capture 1">
+        <img src="screens/restaurant2.png" alt="Capture 2">
+    </div>
+</div>
+
+<!-- Projet Gestion Info Universitaire -->
+<div id="modal-gestion" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Gestion Info Universitaire</h2>
+        <p>Application web de gestion des informations académiques, utilisateurs et cours.</p>
+        <h3>Technologies :</h3>
+        <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>PHP & MySQL</li>
+        </ul>
+        <h3>Captures d'écran :</h3>
+        <img src="screens/gestion1.png" alt="Capture 1">
+        <img src="screens/gestion2.png" alt="Capture 2">
+    </div>
+</div>
+
+<!-- Projet Chatbot -->
+<div id="modal-chatbot" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Chatbot Intelligent</h2>
+        <p>Chatbot avancé basé sur ChatGPT pour répondre aux questions automatiquement.</p>
+        <h3>Technologies :</h3>
+        <ul>
+            <li>Node.js</li>
+            <li>Express.js</li>
+            <li>API ChatGPT</li>
+        </ul>
+    </div>
+</div>
+
+<!-- Projet Maison Connectée -->
+<div id="modal-iot" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Maison Connectée</h2>
+        <p>Système IoT permettant de contrôler l’éclairage, la température et la sécurité via une application web.</p>
+        <h3>Technologies :</h3>
+        <ul>
+            <li>ESP32</li>
+            <li>Arduino</li>
+            <li>Node.js</li>
+            <li>React</li>
+        </ul>
+        <h3>Captures d'écran :</h3>
+        <img src="screens/iot1.png" alt="Capture 1">
+    </div>
+</div>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact</h2>
+    <p>benhaimoud20@gmail.com</p>
+</section>
+
+<footer>
+    © 2025 — Yahya B.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
